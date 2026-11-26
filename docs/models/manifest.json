@@ -1,0 +1,1 @@
+{"models": [{"size": 26283310, "parts": ["safevision_int8.part00.bin", "safevision_int8.part01.bin"]}, {"size": 103655322, "parts": ["safevision.part00.bin", "safevision.part01.bin", "safevision.part02.bin", "safevision.part03.bin", "safevision.part04.bin"]}]}
